@@ -102,7 +102,7 @@ weather-air-quality-pipeline/
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/saadesstitou/weather-air-quality-pipeline.git
 cd weather-air-quality-pipeline
 ```
 
