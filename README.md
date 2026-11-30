@@ -129,10 +129,18 @@ Activate it:
 pip install -r requirements.txt
 ```
 
+
 ### 4. Configure environment variables
 
-Create a `.env` file in the project root and configure your PostgreSQL connection settings.
+Create a `.env` file in the project root directory:
 
+```env
+DB_HOST=localhost
+DB_PORT=5433
+DB_NAME=weather_air_quality_db
+DB_USER=your_postgres_username
+DB_PASSWORD=your_postgres_password
+```
 
 ### 5. Set up the database
 
