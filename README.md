@@ -116,7 +116,7 @@ Activate it:
 
 **Windows:**
 ```bash
-.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 ```
 
 ### 3. Install dependencies
