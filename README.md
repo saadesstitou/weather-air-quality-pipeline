@@ -77,28 +77,24 @@ The PostgreSQL database contains the following main tables:
 ```text
 weather-air-quality-pipeline/
 │
-├── data/
-│   └── bronze/
-│       ├── weather/
-│       └── air_quality/
-│
+├── .vscode/
 ├── notebooks/
-│
 ├── sql/
 │   ├── schema.sql
-│   └── gold_views.sql
+│   ├── seed.sql
+│   ├── gold_views.sql
+│   └── queries.sql
 │
 ├── src/
 │   ├── extraction/
-│   ├── transformation/
 │   ├── loading/
+│   ├── transformation/
 │   ├── utils/
 │   └── main.py
 │
-├── logs/
 ├── .gitignore
-├── requirements.txt
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## Installation and Configuration
