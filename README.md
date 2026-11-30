@@ -133,11 +133,16 @@ pip install -r requirements.txt
 
 Create a `.env` file in the project root and configure your PostgreSQL connection settings.
 
+
 ### 5. Set up the database
 
-Execute the SQL statements in `sql/schema.sql` to create the required database structures.
+Create a PostgreSQL database.
 
-Execute `sql/gold_views.sql` to create the Gold Layer views.
+Execute the SQL files in the following order:
+
+1. `sql/schema.sql` — Creates the database schemas and tables.
+2. `sql/seed.sql` — Inserts the initial city records.
+3. `sql/gold_views.sql` — Creates the Gold Layer views.
 
 ## Running the Pipeline
 
